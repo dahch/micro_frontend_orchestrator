@@ -1,0 +1,71 @@
+/*
+ * ─────────────────────────────────────────────────────────
+ * Global Styles — Host Shell
+ *
+ * This is the CSS entry point. Tailwind is loaded first,
+ * then the shared design tokens from @config/tailwind-preset.
+ * ─────────────────────────────────────────────────────────
+ */
+
+@import "tailwindcss";
+@import "@config/tailwind-preset/theme.css";
+
+/* Scan shared packages for Tailwind class usage */
+@source "../../packages/shared-types/src/**/*.{ts,tsx}";
+
+/* ── Base Resets ───────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--color-surface-950);
+  color: var(--color-surface-100);
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Focus Styles ──────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-primary-400);
+  outline-offset: 2px;
+}
+
+/* ── Selection ─────────────────────────────────────────── */
+::selection {
+  background-color: var(--color-primary-500);
+  color: white;
+}
+
+/* ── Scrollbar (Webkit) ────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface-900);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-600);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-surface-500);
+}

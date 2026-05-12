@@ -1,0 +1,22 @@
+{
+  "name": "@config/eslint-preset",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./base": "./base.mjs",
+    "./react": "./react.mjs"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.18.0",
+    "typescript-eslint": "^8.22.0",
+    "globals": "^16.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.18.0"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0",
+    "typescript": "^5.7.0"
+  }
+}

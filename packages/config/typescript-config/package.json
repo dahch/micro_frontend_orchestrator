@@ -1,0 +1,14 @@
+{
+  "name": "@config/typescript-config",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    "./base": "./base.json",
+    "./react-app": "./react-app.json",
+    "./react-library": "./react-library.json"
+  }
+}
